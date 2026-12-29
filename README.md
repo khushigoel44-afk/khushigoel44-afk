@@ -2,7 +2,7 @@
 
 ###
 
-<h4 align="center">Devops Engineer | Python | Machine Learning</h4>
+<h4 align="center">Backend And Devops Engineer</h4>
 
 ###
 
@@ -25,7 +25,7 @@
 
 ###
 
-<h4 align="left">I'm a Computer Science Engineering student specializing in AI/ML, with a heavy focus on DevOps, cloud infrastructure, and competitive programming. I build scalable applications, automate workflows, and optimize backend systems.<br><br>🛠️ Core Focus: Data Structures & Algorithms (C++), CI/CD, Containerization, and Cloud Deployments.<br><br>🧠 Tech Stack: C++ | Python | Linux Shell Scripting | Docker | AWS | Kubernetes | Git & GitHub Actions.<br><br>👥 Community: Co-ordinator at The Programming Club.</h4>
+<h4 align="left">I'm a Computer Science Engineering student specializing in AI/ML, with a heavy focus on DevOps, cloud infrastructure, Backend and competitive programming. I build scalable applications, automate workflows, and optimize backend systems.<br><br>🛠️ Core Focus: Data Structures & Algorithms (C++), CI/CD, Containerization, and Cloud Deployments.<br><br>🧠 Tech Stack: C++ | Python | Linux Shell Scripting | Docker | AWS | Kubernetes | Git & GitHub Actions.<br><br>👥 Community: Co-ordinator at The Programming Club.</h4>
 
 ###
 
